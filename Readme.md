@@ -1,7 +1,7 @@
 # 📈 Prognos: Investment Simulator and Comparison Tool
 Prognos is a smart investment simulator and comparison tool that aims to help users make better investment choices. The program has an easy to use interface for selecting investment categories, entering investment information, and modeling investment results. Prognos allows consumers to see full results, test different investment scenarios and make investment decisions based on data.
 
-## 📱 System Showcase
+## System Showcase
 
 <div align="center">
   <img src="./assets/mockup.png" alt="PrognosApp Cross-Platform" width="1000"/>
@@ -9,14 +9,14 @@ Prognos is a smart investment simulator and comparison tool that aims to help us
 
 <br>
 
-## 🚀 Features
+## Features
 - **Investment Selection**: Users are able to compare up to two types of investments.
 - **Investment Details**: The user is able to enter details of the investment they choose, such as the amount and the duration.
 - **Simulation Results**: The application simulates the results of investment and presents the results in a clear and easy to understand format.
 - **Comparison**: Users can compare results of different investment scenarios.
 - **Responsive Design**: The application is responsive, so it works well on different devices and screen sizes.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Frontend**: SwiftUI
 - **Backend**: Not applicable (client-side application)
 - **Database**: Not applicable (client-side application)
@@ -25,7 +25,7 @@ Prognos is a smart investment simulator and comparison tool that aims to help us
 - **Frameworks**: Combine, UIKit (for UIPageControl customization)
 - **Libraries**: Charts (for creating charts in the results view)
 
-## 📂 Project Structure
+## Project Structure
 ```
 Prognos
 ├── Prognos
@@ -48,7 +48,7 @@ Prognos
 │   │   ├── TelaResultadosView.swift
 ```
 
-## 📱 System in Action: Core Flow
+## System in Action: Core Flow
 
 Experience the seamless journey from asset selection to the final reactive dashboard, engineered and tailored natively for both platforms.
 
@@ -73,7 +73,7 @@ The macOS interface leverages wider screens to display parameters and results si
 | *State-driven limits restrict selection to 2 assets, dynamically enabling the Call-to-Action.* | *Real-time search filtering and custom accordion views for educational content.* |
 ---
 
-## 📦 Installation & Build
+## Installation & Build
 
 PrognosApp is a native Apple ecosystem project. To run it locally, follow these steps:
 
@@ -102,7 +102,7 @@ Press `Cmd + R` or click the Play (▶) button. Xcode will resolve any internal 
 
 ---
 
-## 💻 Usage Guide
+## Usage Guide
 
 Once the application is compiled and running, explore the simulation engine by following the core flow:
 
